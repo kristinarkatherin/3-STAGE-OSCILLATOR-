@@ -1,6 +1,6 @@
 # 3-STAGE-OSCILLATOR-
-## REG NUM :
-## NAME :
+## REG NUM : 212226370001
+## NAME : Kristina R Katherin
 
 ## Aim: To Design CMOS 3 stage oscillator and OP analysis.
 
@@ -40,6 +40,8 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes, the transient automatically will be popped up along file.
 
 ## waveform:
+<img width="1344" height="756" alt="oscillator" src="https://github.com/user-attachments/assets/7876f0f9-586c-4683-828d-12e54fbe1935" />
+
 
 
 ## Result:
